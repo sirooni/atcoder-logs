@@ -1,0 +1,1 @@
+print(format(int(input())%100, "0>2"))
